@@ -28,11 +28,11 @@ OUTPUT_SCHEMA = {
                 "color": {"type": "STRING"},
                 "material": {"type": "STRING"},
                 "size_system": {"type": "STRING", "description": "如 US, EU, Universal"},
-                "gender_or_audience": {"type": "STRING", "description": "如 Men, Women, Unisex, Kids"}
-            },
-            "additionalProperties": {
-                "type": "STRING",
-                "description": "根据具体类目动态提取的其他核心属性键值对"
+                "gender_or_audience": {"type": "STRING", "description": "如 Men, Women, Unisex, Kids"},
+                "other_attributes_json": {
+                    "type": "STRING",
+                    "description": "根据具体类目动态提取的其他核心属性键值对，请输出为经过转义的 JSON 字符串格式，如 '{\"style\":\"Casual\"}'"
+                }
             }
         },
         "search_keywords": {
